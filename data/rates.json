@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2026-12-10T01:47:36.141564Z",
+  "updatedAt": "2026-12-10T16:00:58.680887Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 66.690321,
@@ -69,7 +69,7 @@
     "IMP": 0.766721,
     "INR": 92.641502,
     "IQD": 1681.0,
-    "IRR": 2912700.0,
+    "IRR": 2910000.0,
     "ISK": 125.796749,
     "JEP": 0.766721,
     "JMD": 158.442277,
@@ -105,7 +105,7 @@
     "MYR": 4.134725,
     "MZN": 63.854423,
     "NAD": 17.36936,
-    "NGN": 1483.5,
+    "NGN": 1500.0,
     "NIO": 36.760969,
     "NOK": 9.828842,
     "NPR": 148.219756,
@@ -115,7 +115,7 @@
     "PEN": 3.465758,
     "PGK": 4.507785,
     "PHP": 64.188229,
-    "PKR": 278.725,
+    "PKR": 278.67499999999995,
     "PLN": 4.088068,
     "PYG": 6304.678986,
     "QAR": 3.64,
@@ -175,49 +175,49 @@
       "source": "Argentina Blue · DolarApi",
       "buy": 1655.0,
       "sell": 1675.0,
-      "updatedAt": "2026-12-09T21:05:00.000Z"
+      "updatedAt": "2026-12-10T15:05:00.000Z"
     },
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
       "buy": 1681.0,
       "sell": 1681.0,
-      "updatedAt": "2026-12-09T18:30:48.000Z"
+      "updatedAt": "2026-12-10T13:29:33.000Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2026-12-09T11:46:23.764481Z"
+      "updatedAt": "2026-12-10T16:00:54.324273Z"
     },
     "LBP": {
       "kind": "cash-market",
       "source": "Lebanon cash · LBPRate",
       "buy": 89500.0,
       "sell": 89700.0,
-      "updatedAt": "2026-12-10T01:47:32.020861Z"
+      "updatedAt": "2026-12-10T16:00:55.175747Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
-      "buy": 1478.5,
-      "sell": 1488.5,
-      "updatedAt": "2026-12-10T01:47:34.908720Z"
+      "buy": 1490.0,
+      "sell": 1510.0,
+      "updatedAt": "2026-12-10T16:00:57.303540Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
-      "buy": 277.5,
-      "sell": 279.95,
-      "updatedAt": "2026-12-10T01:47:35.356377Z"
+      "buy": 277.45,
+      "sell": 279.9,
+      "updatedAt": "2026-12-10T16:00:58.210012Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
       "buy": 15475.0,
       "sell": 15525.0,
-      "updatedAt": "2026-12-10T01:47:31.509527Z"
+      "updatedAt": "2026-12-10T16:00:55.075558Z"
     }
   }
 }
