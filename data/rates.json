@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2026-12-19T18:51:51.471362Z",
+  "updatedAt": "2026-12-19T21:48:41.576245Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 66.835374,
@@ -175,7 +175,7 @@
       "source": "Argentina Blue · DolarApi",
       "buy": 1670.0,
       "sell": 1690.0,
-      "updatedAt": "2026-12-19T18:05:00.000Z"
+      "updatedAt": "2026-12-19T21:05:00.000Z"
     },
     "IQD": {
       "kind": "parallel",
@@ -189,35 +189,35 @@
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2026-12-19T18:51:28.350232Z"
+      "updatedAt": "2026-12-19T21:48:36.063600Z"
     },
     "LBP": {
       "kind": "cash-market",
       "source": "Lebanon cash · LBPRate",
       "buy": 89500.0,
       "sell": 89700.0,
-      "updatedAt": "2026-12-19T18:51:29.769841Z"
+      "updatedAt": "2026-12-19T21:48:37.208531Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
       "buy": 1523.0,
       "sell": 1535.0,
-      "updatedAt": "2026-12-19T18:51:50.329417Z"
+      "updatedAt": "2026-12-19T21:48:40.036171Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
       "buy": 277.0,
       "sell": 278.95,
-      "updatedAt": "2026-12-19T18:51:50.717891Z"
+      "updatedAt": "2026-12-19T21:48:40.898722Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
       "buy": 14500.0,
       "sell": 14700.0,
-      "updatedAt": "2026-12-19T18:51:29.283876Z"
+      "updatedAt": "2026-12-19T21:48:36.764853Z"
     }
   }
 }
