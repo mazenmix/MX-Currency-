@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2026-12-22T14:54:31.466188Z",
+  "updatedAt": "2026-12-22T20:41:23.369205Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 66.938277,
@@ -68,8 +68,8 @@
     "ILS": 3.324246,
     "IMP": 0.782526,
     "INR": 92.496665,
-    "IQD": 1682.0,
-    "IRR": 2892200.0,
+    "IQD": 1682.25,
+    "IRR": 2895000.0,
     "ISK": 127.342066,
     "JEP": 0.782526,
     "JMD": 158.433458,
@@ -105,7 +105,7 @@
     "MYR": 4.18706,
     "MZN": 63.781949,
     "NAD": 17.726768,
-    "NGN": 1529.0,
+    "NGN": 1500.0,
     "NIO": 36.769367,
     "NOK": 9.953319,
     "NPR": 147.984154,
@@ -175,49 +175,49 @@
       "source": "Argentina Blue · DolarApi",
       "buy": 1685.0,
       "sell": 1705.0,
-      "updatedAt": "2026-12-22T14:03:00.000Z"
+      "updatedAt": "2026-12-22T20:03:00.000Z"
     },
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
-      "buy": 1682.0,
-      "sell": 1682.0,
-      "updatedAt": "2026-12-22T13:00:02.000Z"
+      "buy": 1682.25,
+      "sell": 1682.25,
+      "updatedAt": "2026-12-22T18:26:56.000Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2026-12-22T14:54:08.162852Z"
+      "updatedAt": "2026-12-22T20:41:18.417542Z"
     },
     "LBP": {
       "kind": "cash-market",
       "source": "Lebanon cash · LBPRate",
       "buy": 89400.0,
       "sell": 89700.0,
-      "updatedAt": "2026-12-22T14:54:09.408084Z"
+      "updatedAt": "2026-12-22T20:41:19.284554Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
-      "buy": 1523.0,
-      "sell": 1535.0,
-      "updatedAt": "2026-12-22T14:54:29.934104Z"
+      "buy": 1490.0,
+      "sell": 1510.0,
+      "updatedAt": "2026-12-22T20:41:21.627279Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
       "buy": 277.1,
       "sell": 278.95,
-      "updatedAt": "2026-12-22T14:54:30.723280Z"
+      "updatedAt": "2026-12-22T20:41:22.617288Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
       "buy": 14500.0,
       "sell": 14650.0,
-      "updatedAt": "2026-12-22T14:54:08.906025Z"
+      "updatedAt": "2026-12-22T20:41:18.883247Z"
     }
   }
 }
