@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2026-12-24T00:13:58.674822Z",
+  "updatedAt": "2026-12-24T06:22:36.098995Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 67.158803,
@@ -68,7 +68,7 @@
     "ILS": 3.305524,
     "IMP": 0.784145,
     "INR": 92.913407,
-    "IQD": 1684.0,
+    "IQD": 1685.0,
     "IRR": 2895000.0,
     "ISK": 127.2167,
     "JEP": 0.784145,
@@ -115,7 +115,7 @@
     "PEN": 3.487728,
     "PGK": 4.529335,
     "PHP": 64.242032,
-    "PKR": 277.95,
+    "PKR": 278.0,
     "PLN": 4.151219,
     "PYG": 6215.443238,
     "QAR": 3.64,
@@ -180,44 +180,44 @@
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
-      "buy": 1684.0,
-      "sell": 1684.0,
-      "updatedAt": "2026-12-23T14:45:11.000Z"
+      "buy": 1685.0,
+      "sell": 1685.0,
+      "updatedAt": "2026-12-23T19:44:04.000Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2026-12-24T00:13:54.579027Z"
+      "updatedAt": "2026-12-24T06:22:12.946660Z"
     },
     "LBP": {
       "kind": "cash-market",
       "source": "Lebanon cash · LBPRate",
       "buy": 89500.0,
       "sell": 89700.0,
-      "updatedAt": "2026-12-24T00:13:55.453820Z"
+      "updatedAt": "2026-12-24T06:22:13.848891Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
       "buy": 1490.0,
       "sell": 1510.0,
-      "updatedAt": "2026-12-24T00:13:57.448617Z"
+      "updatedAt": "2026-12-24T06:22:34.441127Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
-      "buy": 277.0,
-      "sell": 278.9,
-      "updatedAt": "2026-12-24T00:13:58.099928Z"
+      "buy": 277.05,
+      "sell": 278.95,
+      "updatedAt": "2026-12-24T06:22:35.335715Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
       "buy": 14300.0,
       "sell": 14500.0,
-      "updatedAt": "2026-12-24T00:13:55.228592Z"
+      "updatedAt": "2026-12-24T06:22:13.376571Z"
     }
   }
 }
