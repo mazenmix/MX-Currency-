@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2026-12-25T12:53:16.419592Z",
+  "updatedAt": "2026-12-25T19:11:08.191008Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 66.966216,
@@ -68,7 +68,7 @@
     "ILS": 3.30054,
     "IMP": 0.782334,
     "INR": 92.954692,
-    "IQD": 1683.0,
+    "IQD": 1684.0,
     "IRR": 2897100.0,
     "ISK": 126.960398,
     "JEP": 0.782334,
@@ -175,49 +175,49 @@
       "source": "Argentina Blue · DolarApi",
       "buy": 1685.0,
       "sell": 1705.0,
-      "updatedAt": "2026-12-25T12:05:00.000Z"
+      "updatedAt": "2026-12-25T19:02:00.000Z"
     },
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
-      "buy": 1683.0,
-      "sell": 1683.0,
-      "updatedAt": "2026-12-24T16:52:45.000Z"
+      "buy": 1684.0,
+      "sell": 1684.0,
+      "updatedAt": "2026-12-25T15:27:20.000Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2026-12-25T12:53:11.374424Z"
+      "updatedAt": "2026-12-25T19:11:03.287806Z"
     },
     "LBP": {
       "kind": "cash-market",
       "source": "Lebanon cash · LBPRate",
       "buy": 89400.0,
       "sell": 89700.0,
-      "updatedAt": "2026-12-25T12:53:12.460281Z"
+      "updatedAt": "2026-12-25T19:11:04.467796Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
       "buy": 1492.0,
       "sell": 1510.0,
-      "updatedAt": "2026-12-25T12:53:14.930390Z"
+      "updatedAt": "2026-12-25T19:11:06.600842Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
       "buy": 277.05,
       "sell": 278.95,
-      "updatedAt": "2026-12-25T12:53:15.739646Z"
+      "updatedAt": "2026-12-25T19:11:07.542055Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
       "buy": 14200.0,
       "sell": 14400.0,
-      "updatedAt": "2026-12-25T12:53:12.064467Z"
+      "updatedAt": "2026-12-25T19:11:04.014108Z"
     }
   }
 }
