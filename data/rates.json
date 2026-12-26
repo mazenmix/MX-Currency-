@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2026-12-26T16:32:41.759004Z",
+  "updatedAt": "2026-12-26T20:24:13.397076Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 67.075318,
@@ -69,7 +69,7 @@
     "IMP": 0.78193,
     "INR": 92.946475,
     "IQD": 1684.0,
-    "IRR": 2866300.0,
+    "IRR": 2862000.0,
     "ISK": 126.928876,
     "JEP": 0.78193,
     "JMD": 158.310877,
@@ -175,49 +175,49 @@
       "source": "Argentina Blue · DolarApi",
       "buy": 1685.0,
       "sell": 1705.0,
-      "updatedAt": "2026-12-26T15:02:00.000Z"
+      "updatedAt": "2026-12-26T18:04:00.000Z"
     },
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
       "buy": 1684.0,
       "sell": 1684.0,
-      "updatedAt": "2026-12-26T13:16:02.512Z"
+      "updatedAt": "2026-12-26T18:47:59.000Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2026-12-26T16:32:38.526198Z"
+      "updatedAt": "2026-12-26T20:24:10.016777Z"
     },
     "LBP": {
       "kind": "cash-market",
       "source": "Lebanon cash · LBPRate",
       "buy": 89400.0,
       "sell": 89700.0,
-      "updatedAt": "2026-12-26T16:32:38.928091Z"
+      "updatedAt": "2026-12-26T20:24:10.637375Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
       "buy": 1492.0,
       "sell": 1510.0,
-      "updatedAt": "2026-12-26T16:32:40.601245Z"
+      "updatedAt": "2026-12-26T20:24:12.257520Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
       "buy": 277.05,
       "sell": 278.95,
-      "updatedAt": "2026-12-26T16:32:41.292393Z"
+      "updatedAt": "2026-12-26T20:24:13.114264Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
       "buy": 14100.0,
       "sell": 14200.0,
-      "updatedAt": "2026-12-26T16:32:38.828262Z"
+      "updatedAt": "2026-12-26T20:24:10.315269Z"
     }
   }
 }
