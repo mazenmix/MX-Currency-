@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2026-12-26T03:17:28.230540Z",
+  "updatedAt": "2026-12-26T10:21:25.315245Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 67.075318,
@@ -69,7 +69,7 @@
     "IMP": 0.78193,
     "INR": 92.946475,
     "IQD": 1684.0,
-    "IRR": 2897100.0,
+    "IRR": 2879200.0,
     "ISK": 126.928876,
     "JEP": 0.78193,
     "JMD": 158.310877,
@@ -136,7 +136,7 @@
     "SRD": 37.347052,
     "SSP": 6188.36299,
     "STN": 22.897547,
-    "SYP": 14300.0,
+    "SYP": 14050.0,
     "SZL": 17.73485,
     "THB": 33.938962,
     "TJS": 9.255305,
@@ -182,42 +182,42 @@
       "source": "Baghdad Kifah board · @dollariraqi",
       "buy": 1684.0,
       "sell": 1684.0,
-      "updatedAt": "2026-12-25T15:27:20.000Z"
+      "updatedAt": "2026-12-26T09:17:02.174Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2026-12-26T03:17:23.243817Z"
+      "updatedAt": "2026-12-26T10:21:20.402977Z"
     },
     "LBP": {
       "kind": "cash-market",
       "source": "Lebanon cash · LBPRate",
       "buy": 89400.0,
       "sell": 89700.0,
-      "updatedAt": "2026-12-26T03:17:24.194110Z"
+      "updatedAt": "2026-12-26T10:21:21.555553Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
       "buy": 1492.0,
       "sell": 1510.0,
-      "updatedAt": "2026-12-26T03:17:26.655409Z"
+      "updatedAt": "2026-12-26T10:21:23.834918Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
       "buy": 277.05,
       "sell": 278.95,
-      "updatedAt": "2026-12-26T03:17:27.474473Z"
+      "updatedAt": "2026-12-26T10:21:24.626282Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
-      "buy": 14200.0,
-      "sell": 14400.0,
-      "updatedAt": "2026-12-26T03:17:23.714359Z"
+      "buy": 14000.0,
+      "sell": 14100.0,
+      "updatedAt": "2026-12-26T10:21:21.144050Z"
     }
   }
 }
