@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2026-12-27T11:24:01.920690Z",
+  "updatedAt": "2026-12-27T17:28:33.840117Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 67.103776,
@@ -68,8 +68,8 @@
     "ILS": 3.297243,
     "IMP": 0.782014,
     "INR": 92.951312,
-    "IQD": 1683.0,
-    "IRR": 2861000.0,
+    "IQD": 1684.0,
+    "IRR": 2857700.0,
     "ISK": 126.92866,
     "JEP": 0.782014,
     "JMD": 158.305664,
@@ -175,49 +175,49 @@
       "source": "Argentina Blue · DolarApi",
       "buy": 1685.0,
       "sell": 1705.0,
-      "updatedAt": "2026-12-26T21:34:00.000Z"
+      "updatedAt": "2026-12-27T15:04:00.000Z"
     },
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
-      "buy": 1682.5,
-      "sell": 1683.0,
-      "updatedAt": "2026-12-27T10:19:02.690Z"
+      "buy": 1684.0,
+      "sell": 1684.0,
+      "updatedAt": "2026-12-27T16:14:04.308Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2026-12-27T11:23:56.346639Z"
+      "updatedAt": "2026-12-27T17:28:30.296286Z"
     },
     "LBP": {
       "kind": "cash-market",
       "source": "Lebanon cash · LBPRate",
-      "buy": 89300.0,
-      "sell": 89700.0,
-      "updatedAt": "2026-12-27T11:23:57.642110Z"
+      "buy": 89400.0,
+      "sell": 89600.0,
+      "updatedAt": "2026-12-27T17:28:30.671692Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
       "buy": 1492.0,
       "sell": 1510.0,
-      "updatedAt": "2026-12-27T11:24:00.174188Z"
+      "updatedAt": "2026-12-27T17:28:32.941218Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
       "buy": 277.05,
       "sell": 278.95,
-      "updatedAt": "2026-12-27T11:24:01.254079Z"
+      "updatedAt": "2026-12-27T17:28:33.559770Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
       "buy": 14100.0,
       "sell": 14200.0,
-      "updatedAt": "2026-12-27T11:23:57.198794Z"
+      "updatedAt": "2026-12-27T17:28:30.587823Z"
     }
   }
 }
