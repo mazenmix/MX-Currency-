@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2026-12-30T03:30:19.247046Z",
+  "updatedAt": "2026-12-30T11:11:33.408522Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 66.870666,
@@ -68,8 +68,8 @@
     "ILS": 3.317536,
     "IMP": 0.783691,
     "INR": 93.630979,
-    "IQD": 1684.0,
-    "IRR": 2907000.0,
+    "IQD": 1682.0,
+    "IRR": 2924800.0,
     "ISK": 127.133388,
     "JEP": 0.783691,
     "JMD": 158.253099,
@@ -136,7 +136,7 @@
     "SRD": 37.350813,
     "SSP": 6226.436946,
     "STN": 23.002646,
-    "SYP": 14250.0,
+    "SYP": 14237.5,
     "SZL": 17.88436,
     "THB": 33.98541,
     "TJS": 9.256207,
@@ -180,44 +180,44 @@
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
-      "buy": 1684.0,
-      "sell": 1684.0,
-      "updatedAt": "2026-12-29T17:50:44.000Z"
+      "buy": 1682.0,
+      "sell": 1682.0,
+      "updatedAt": "2026-12-30T10:05:02.508Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2026-12-30T03:30:14.579349Z"
+      "updatedAt": "2026-12-30T11:11:29.428270Z"
     },
     "LBP": {
       "kind": "cash-market",
       "source": "Lebanon cash · LBPRate",
       "buy": 89400.0,
       "sell": 89700.0,
-      "updatedAt": "2026-12-30T03:30:15.351160Z"
+      "updatedAt": "2026-12-30T11:11:30.169115Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
       "buy": 1492.0,
       "sell": 1510.0,
-      "updatedAt": "2026-12-30T03:30:18.083886Z"
+      "updatedAt": "2026-12-30T11:11:32.309463Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
       "buy": 277.0,
       "sell": 278.85,
-      "updatedAt": "2026-12-30T03:30:18.654262Z"
+      "updatedAt": "2026-12-30T11:11:32.939346Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
       "buy": 14200.0,
-      "sell": 14300.0,
-      "updatedAt": "2026-12-30T03:30:15.149054Z"
+      "sell": 14275.0,
+      "updatedAt": "2026-12-30T11:11:29.935946Z"
     }
   }
 }
