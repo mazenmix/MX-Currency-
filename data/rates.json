@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2027-01-01T09:05:34.194637Z",
+  "updatedAt": "2027-01-01T17:19:09.075252Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 66.602606,
@@ -68,7 +68,7 @@
     "ILS": 3.365797,
     "IMP": 0.787725,
     "INR": 93.627083,
-    "IQD": 1685.0,
+    "IQD": 1684.0,
     "IRR": 2949400.0,
     "ISK": 127.445092,
     "JEP": 0.787725,
@@ -115,7 +115,7 @@
     "PEN": 3.502748,
     "PGK": 4.530806,
     "PHP": 64.326339,
-    "PKR": 278.0,
+    "PKR": 277.925,
     "PLN": 4.197765,
     "PYG": 6208.904713,
     "QAR": 3.64,
@@ -175,21 +175,21 @@
       "source": "Argentina Blue · DolarApi",
       "buy": 1695.0,
       "sell": 1715.0,
-      "updatedAt": "2027-01-01T01:21:00.000Z"
+      "updatedAt": "2027-01-01T17:02:00.000Z"
     },
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
-      "buy": 1684.5,
-      "sell": 1685.0,
-      "updatedAt": "2026-12-31T12:06:13.000Z"
+      "buy": 1684.0,
+      "sell": 1684.0,
+      "updatedAt": "2027-01-01T14:58:45.000Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2027-01-01T09:05:30.310313Z"
+      "updatedAt": "2027-01-01T17:19:05.940034Z"
     },
     "LBP": {
       "kind": "cash-market",
@@ -203,21 +203,21 @@
       "source": "Nigeria black market · NGNRates",
       "buy": 1490.0,
       "sell": 1510.0,
-      "updatedAt": "2027-01-01T09:05:33.256649Z"
+      "updatedAt": "2027-01-01T17:19:08.191081Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
-      "buy": 277.1,
-      "sell": 278.9,
-      "updatedAt": "2027-01-01T09:05:33.785233Z"
+      "buy": 277.0,
+      "sell": 278.85,
+      "updatedAt": "2027-01-01T17:19:08.807864Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
       "buy": 14175.0,
       "sell": 14250.0,
-      "updatedAt": "2027-01-01T09:05:30.594822Z"
+      "updatedAt": "2027-01-01T17:19:06.429864Z"
     }
   }
 }
