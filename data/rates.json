@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2027-01-02T02:58:13.835791Z",
+  "updatedAt": "2027-01-02T10:09:05.789185Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 66.594904,
@@ -68,8 +68,8 @@
     "ILS": 3.368794,
     "IMP": 0.788064,
     "INR": 93.671708,
-    "IQD": 1684.0,
-    "IRR": 2949400.0,
+    "IQD": 1695.0,
+    "IRR": 2930000.0,
     "ISK": 127.422285,
     "JEP": 0.788064,
     "JMD": 158.241967,
@@ -136,7 +136,7 @@
     "SRD": 37.33802,
     "SSP": 6185.62845,
     "STN": 23.197562,
-    "SYP": 14212.5,
+    "SYP": 14237.5,
     "SZL": 18.022734,
     "THB": 34.072413,
     "TJS": 9.226835,
@@ -180,37 +180,37 @@
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
-      "buy": 1684.0,
-      "sell": 1684.0,
-      "updatedAt": "2027-01-01T14:58:45.000Z"
+      "buy": 1695.0,
+      "sell": 1695.0,
+      "updatedAt": "2027-01-02T09:04:02.508Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2027-01-02T02:58:09.975430Z"
+      "updatedAt": "2027-01-02T10:09:00.185908Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
       "buy": 1490.0,
       "sell": 1510.0,
-      "updatedAt": "2027-01-02T02:58:12.829185Z"
+      "updatedAt": "2027-01-02T10:09:04.258632Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
       "buy": 277.0,
       "sell": 278.85,
-      "updatedAt": "2027-01-02T02:58:13.379958Z"
+      "updatedAt": "2027-01-02T10:09:05.084517Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
-      "buy": 14175.0,
-      "sell": 14250.0,
-      "updatedAt": "2027-01-02T02:58:10.293537Z"
+      "buy": 14200.0,
+      "sell": 14275.0,
+      "updatedAt": "2027-01-02T10:09:00.913147Z"
     }
   }
 }
