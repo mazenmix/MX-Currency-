@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "updatedAt": "2027-01-02T10:09:05.789185Z",
+  "updatedAt": "2027-01-02T16:54:40.024680Z",
   "rates": {
     "AED": 3.6725,
     "AFN": 66.594904,
@@ -68,8 +68,8 @@
     "ILS": 3.368794,
     "IMP": 0.788064,
     "INR": 93.671708,
-    "IQD": 1695.0,
-    "IRR": 2930000.0,
+    "IQD": 1696.0,
+    "IRR": 2920000.0,
     "ISK": 127.422285,
     "JEP": 0.788064,
     "JMD": 158.241967,
@@ -136,7 +136,7 @@
     "SRD": 37.33802,
     "SSP": 6185.62845,
     "STN": 23.197562,
-    "SYP": 14237.5,
+    "SYP": 14287.5,
     "SZL": 18.022734,
     "THB": 34.072413,
     "TJS": 9.226835,
@@ -175,42 +175,42 @@
       "source": "Argentina Blue · DolarApi",
       "buy": 1695.0,
       "sell": 1715.0,
-      "updatedAt": "2027-01-02T01:07:00.000Z"
+      "updatedAt": "2027-01-02T15:02:00.000Z"
     },
     "IQD": {
       "kind": "parallel",
       "source": "Baghdad Kifah board · @dollariraqi",
-      "buy": 1695.0,
-      "sell": 1695.0,
-      "updatedAt": "2027-01-02T09:04:02.508Z"
+      "buy": 1696.0,
+      "sell": 1696.0,
+      "updatedAt": "2027-01-02T15:49:02.637Z"
     },
     "IRR": {
       "kind": "free-market",
       "source": "Iran free market · TGJU",
       "buy": null,
       "sell": null,
-      "updatedAt": "2027-01-02T10:09:00.185908Z"
+      "updatedAt": "2027-01-02T16:54:34.933571Z"
     },
     "NGN": {
       "kind": "parallel",
       "source": "Nigeria black market · NGNRates",
       "buy": 1490.0,
       "sell": 1510.0,
-      "updatedAt": "2027-01-02T10:09:04.258632Z"
+      "updatedAt": "2027-01-02T16:54:38.483775Z"
     },
     "PKR": {
       "kind": "open-market",
       "source": "Pakistan open market · Forex.com.pk",
       "buy": 277.0,
       "sell": 278.85,
-      "updatedAt": "2027-01-02T10:09:05.084517Z"
+      "updatedAt": "2027-01-02T16:54:39.326212Z"
     },
     "SYP": {
       "kind": "street",
       "source": "Syria street · SP Today",
-      "buy": 14200.0,
-      "sell": 14275.0,
-      "updatedAt": "2027-01-02T10:09:00.913147Z"
+      "buy": 14250.0,
+      "sell": 14325.0,
+      "updatedAt": "2027-01-02T16:54:35.698543Z"
     }
   }
 }
